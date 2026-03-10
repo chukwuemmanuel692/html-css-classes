@@ -1,0 +1,17 @@
+div{
+    background-color: rgb(243, 83, 83);
+    width: 200px;
+    height: 200px;
+    /* display: block; */
+    /* display: inline; */
+    display: inline-block;
+    /* visibility: hidden; */
+}
+span{
+    background-color: rgb(159, 159, 235);
+    width: 200px;
+    height: 200px;
+    /* display: block; */
+    /* display: inline; */
+    display: inline-block;
+}
