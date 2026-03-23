@@ -12,9 +12,23 @@ a:active{
 a:visited{
     color: gray;
 }
-li:hover{
+/* li:hover{
     background-color: yellow;
 }
 li:not(:hover){
     background-color: gainsboro;
+} */
+
+li:nth-child(3n+1){
+    background-color: yellow;
+}
+
+#greeting p{
+    background-color: rgb(175, 175, 229);
+    padding: 10px;
+    display: none;
+}
+
+#greeting:hover p{
+    display: block;
 }
